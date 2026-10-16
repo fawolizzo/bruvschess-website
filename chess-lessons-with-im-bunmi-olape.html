@@ -100,108 +100,20 @@
             instructor, and experienced coach.
           </p>
           <div class="hero-actions">
-            <a class="button primary" href="#coaching-options">View lesson packages</a>
+            <a class="button primary" href="private-chess-lessons.html?coach=im-bunmi-olape#lesson-enquiry">Book Private Chess Lessons</a>
           </div>
         </div>
       </section>
-      <section class="section coach-detail-content" id="coaching-options" aria-label="IM Bunmi Olape profile and lesson packages">
-        <div class="coach-profiles" data-coach-profiles="inPerson" data-coach-id="im-bunmi-olape" data-contact-url="#lesson-enquiry">
-          <article class="coach-profile">
-            <section class="coach-offering" aria-label="In-person coaching packages for IM Bunmi Olape">
-              <div class="coach-offering-heading"><span>In-person coaching</span><h4>IM Bunmi Olape's lesson packages</h4><p>These prices apply specifically to IM Bunmi Olape.</p></div>
-              <div class="coach-package-grid">
-                <article class="coach-package-card"><div><span>Single lesson</span><h4>Single In-Person Lesson</h4></div><strong>₦40,000</strong><small>Single coaching lesson</small><p>A focused one-on-one session with IM Bunmi Olape.</p></article>
-                <article class="coach-package-card"><div><span>5 lessons</span><h4>5-Lesson In-Person Package</h4></div><strong>₦180,000</strong><small>₦36,000 per lesson</small><p>Five scheduled sessions for steady improvement and guided practice.</p></article>
-                <article class="coach-package-card"><div><span>10 lessons</span><h4>10-Lesson In-Person Package</h4></div><strong>₦330,000</strong><small>₦33,000 per lesson</small><p>Ten sessions for deeper preparation and longer-term development.</p></article>
-              </div>
-              <p class="transport-included">In-person package prices include your coach's travel within his regular service area. There are no extra transport charges on top of the package price.</p>
-            </section>
-          </article>
+      <section class="section coach-detail-content" id="coaching-options" aria-label="IM Bunmi Olape profile and experience">
+        <div class="coach-profiles" data-coach-profiles="inPerson" data-coach-id="im-bunmi-olape">
+          <article class="coach-profile"><header class="coach-profile-header"><img src="assets/im-bunmi-olape.jpg" alt="International Master Bunmi Olape"><div><span class="coach-title">International Master · FIDE-Certified Instructor/Trainer</span><h3>IM Bunmi Olape</h3><p>International Master Bunmi Olape is a former Nigerian National Chess Champion and experienced coach who has represented Nigeria at major international events, including Chess Olympiads. He provides personalized, structured in-person training for beginners, school students, adult learners, and experienced players.</p><ul class="coach-highlights"><li>Former Nigerian National Chess Champion</li><li>African Games gold medalist — 2003 and 2011</li><li>Nigeria coach at the 2006 World University Chess Championship</li><li>Former coach of the Oyo State chess team</li><li>Peak FIDE rating: 2306</li></ul></div></header>
+          <footer class="coach-profile-footer"><p>Our standard private lesson rates apply regardless of coach. Indicate your preferred coach when booking; BruvsChess confirms the assigned coach after payment based on availability, location, and suitability.</p><a class="button primary" href="private-chess-lessons.html?coach=im-bunmi-olape#lesson-enquiry">Book Private Chess Lessons</a></footer></article>
         </div>
         <a class="button secondary back-to-coaches" href="coaches.html">Back to all coaches</a>
       </section>
 
       <section class="section contact" id="lesson-enquiry" aria-labelledby="lesson-enquiry-title">
-        <div class="contact-panel">
-          <div>
-            <p class="eyebrow">Prefer to talk first?</p>
-            <h2 id="lesson-enquiry-title">Request a lesson with IM Bunmi Olape.</h2>
-            <p>
-              Send your details and we will follow up by email to confirm availability and payment.
-            </p>
-          </div>
-          <address class="office-card">
-            <span class="office-icon" aria-hidden="true"></span>
-            <span>
-              <strong>Office: Fatima Plaza, Suite A1, Ground floor</strong>
-              <small>Wuye district, FCT Abuja</small>
-            </span>
-          </address>
-        </div>
-        <form class="contact-form booking-form" name="im-bunmi-lessons" action="/thank-you/" method="post" netlify data-netlify="true" netlify-honeypot="bot-field">
-          <input type="hidden" name="form-name" value="im-bunmi-lessons">
-          <input type="hidden" name="subject" data-remove-prefix value="New IM Bunmi Olape lesson enquiry (%{submissionId})">
-          <input type="hidden" name="coach" value="IM Bunmi Olape">
-          <p class="hidden-field">
-            <label>Do not fill this out if you are human <input name="bot-field"></label>
-          </p>
-          <label class="form-field">
-            <span>Parent or learner name</span>
-            <input type="text" name="name" autocomplete="name" required>
-          </label>
-          <label class="form-field">
-            <span>Email</span>
-            <input type="email" name="email" autocomplete="email" required>
-          </label>
-          <label class="form-field">
-            <span>Phone number</span>
-            <input type="tel" name="phone" autocomplete="tel" required>
-          </label>
-          <label class="form-field">
-            <span>Learner age or class</span>
-            <input type="text" name="learner_age_or_class" placeholder="Age 8, Primary 4, SS1, adult beginner, etc." required>
-          </label>
-          <label class="form-field">
-            <span>Current chess level</span>
-            <select name="chess_level" required>
-              <option value="">Select one</option>
-              <option>Complete beginner</option>
-              <option>Knows the basic moves</option>
-              <option>Plays casually</option>
-              <option>School club player</option>
-              <option>Tournament preparation</option>
-              <option>Not sure yet</option>
-            </select>
-          </label>
-          <label class="form-field">
-            <span>Preferred package</span>
-            <select name="preferred_package" data-package-select required>
-              <option value="">Select one</option>
-              <option data-price="40000">Single lesson</option>
-              <option data-price="180000">5 sessions</option>
-              <option data-price="330000">10 sessions</option>
-              <option>Not sure yet</option>
-            </select>
-          </label>
-          <p class="package-total" data-package-total aria-live="polite">Select a package to see its total price.</p>
-          <label class="form-field">
-            <span>State or location</span>
-            <input type="text" name="location" placeholder="FCT Abuja, Lagos, Osun, Rivers, Edo, etc." required>
-          </label>
-          <label class="form-field">
-            <span>Number of learners</span>
-            <input type="number" name="learners" min="1" placeholder="1" required>
-          </label>
-          <label class="form-field form-field-wide">
-            <span>Preferred days and time</span>
-            <input type="text" name="preferred_schedule" placeholder="Saturdays, weekdays after school, evenings, etc." required>
-          </label>
-          <label class="form-field form-field-wide">
-            <span>Learning goal</span>
-            <textarea name="learning_goal" rows="5" placeholder="Tell us what you want to achieve with IM Bunmi Olape." required></textarea>
-          </label>
-          <button class="button primary" type="submit">Request lesson with IM Bunmi</button>
-        </form>
+        <div><h2 id="lesson-enquiry-title">Interested in working with IM Bunmi Olape?</h2><p>Share your coach preference on our main private lessons booking form. All in-person private lessons use the same published rates.</p><a class="button primary" href="private-chess-lessons.html?coach=im-bunmi-olape#lesson-enquiry">Book Private Chess Lessons</a></div>
       </section>
     </main>
 
@@ -216,7 +128,7 @@
       <p>Chess education for schools, students, and families across FCT Abuja, Osun, Edo, Lagos, and Rivers.</p>
     </footer>
 
-    <script src="payment-config.js?v=standard-coach-pricing"></script>
-    <script src="script.js?v=pricing-visibility"></script>
+    <script src="payment-config.js?v=unified-private-pricing"></script>
+    <script src="script.js?v=unified-private-pricing"></script>
   </body>
 </html>

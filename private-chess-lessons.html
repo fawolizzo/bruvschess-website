@@ -99,7 +99,7 @@
               <div class="coach-offering-heading">
                 <span>In-person private coaching</span>
                 <h4 id="inPersonLessons-title">Choose an in-person lesson package</h4>
-                <p>Your coach is assigned according to the learner's needs, location, and availability.</p>
+                <p>The same standard rates apply regardless of coach. You may indicate a preferred coach; BruvsChess confirms the assigned coach after payment based on availability, location, and suitability.</p>
               </div>
               <div class="coach-package-grid">
                 <article class="coach-package-card"><div><span>Single lesson</span><h4>Single In-Person Lesson</h4></div><strong>₦40,000</strong><small>Single coaching lesson</small><p>A focused private coaching session with a BruvsChess instructor assigned to suit the learner.</p></article>
@@ -118,8 +118,8 @@
             <p class="eyebrow">Start here</p>
             <h2 id="lesson-enquiry-title">Request a private lesson.</h2>
             <p>
-              Send the learner details after reviewing the prices above. Our team will assign a
-              suitable coach and confirm the arrangement before payment.
+              Send the learner details after reviewing the prices above. Our team will confirm availability and the booking arrangement
+              before payment. You may indicate a preferred coach; BruvsChess confirms the assigned coach after payment based on availability, location, and suitability.
             </p>
           </div>
           <address class="office-card">
@@ -184,6 +184,17 @@
           </label>
           <p class="package-total" data-package-total aria-live="polite">Select a package to see its total price.</p>
           <label class="form-field">
+            <span>Preferred coach (optional)</span>
+            <select name="preferred_coach" data-coach-select aria-describedby="coach-preference-note">
+              <option value="">Let BruvsChess recommend a coach</option>
+              <option value="IM Bunmi Olape" data-coach-option="im-bunmi-olape">IM Bunmi Olape</option>
+              <option value="Adegbayi Oluwadara" data-coach-option="adegbayi-oluwadara">Adegbayi Oluwadara</option>
+              <option value="Engr. AbdulYazid Aliyu" data-coach-option="engr-abdulyazid-aliyu">Engr. AbdulYazid Aliyu</option>
+              <option value="Andrew Tovshima" data-coach-option="andrew-tovshima">Andrew Tovshima</option>
+            </select>
+          </label>
+          <p id="coach-preference-note">Your preference is subject to availability, location, and suitability. Standard rates apply regardless of coach. BruvsChess confirms the assigned coach after payment.</p>
+          <label class="form-field">
             <span>State or location</span>
             <input type="text" name="location" placeholder="FCT Abuja, Lagos, Osun, Rivers, Edo, etc." required>
           </label>
@@ -215,7 +226,7 @@
       <p>Chess education for schools, students, and families across FCT Abuja, Osun, Edo, Lagos, and Rivers.</p>
     </footer>
 
-    <script src="payment-config.js?v=restored-in-person-pricing"></script>
-    <script src="script.js?v=pricing-visibility"></script>
+    <script src="payment-config.js?v=unified-private-pricing"></script>
+    <script src="script.js?v=unified-private-pricing"></script>
   </body>
 </html>

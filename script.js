@@ -189,52 +189,8 @@ const renderSelectedCoachPricing = (select) => {
   const pricingPanel = select.closest("form")?.querySelector("[data-selected-coach-pricing]");
   if (!coachingConfig || !pricingPanel) return;
 
-  const coachId = select.selectedOptions[0]?.dataset.coachOption;
-  const coach = coachingConfig.coaches.find((item) => item.id === coachId);
-  const offering = coach?.offerings?.inPerson;
-
-  if (!coach || !offering) {
-    pricingPanel.innerHTML = select.value === "not-sure"
-      ? "<p>Not sure who to choose? Send the form and our team will recommend a suitable coach.</p>"
-      : "<p>Select a coach to view their in-person lesson prices.</p>";
-    pricingPanel.classList.remove("has-prices");
-    return;
-  }
-
-  const packages = offering.packages.map((item) => {
-    const perSession = item.sessions > 1 ? Math.round(item.price / item.sessions) : null;
-    const priceDetail = item.priceSuffix || (perSession
-      ? `${formatNaira(perSession)} per lesson`
-      : "Single coaching lesson");
-
-    return `
-      <article class="coach-package-card">
-        <div>
-          <span>${item.label}</span>
-          <h4>${item.name}</h4>
-        </div>
-        <strong>${formatNaira(item.price)}</strong>
-        <small>${priceDetail}</small>
-        <p>${item.description}</p>
-      </article>
-    `;
-  }).join("");
-
-  const bankTransfer = coachingConfig.bankTransfer;
-  pricingPanel.classList.add("has-prices");
-  pricingPanel.innerHTML = `
-    <div class="selected-coach-pricing-heading">
-      <span>Prices for ${coach.name}</span>
-      <strong>${offering.name}</strong>
-    </div>
-    <div class="coach-package-grid">${packages}</div>
-    <p class="transport-included">In-person package prices include your coach's travel within his regular service area. There are no extra transport charges on top of the package price.</p>
-    <div class="selected-coach-bank">
-      <span>Pay after your booking is confirmed</span>
-      <strong>${bankTransfer.accountName}</strong>
-      <p>${bankTransfer.bankName} · ${bankTransfer.accountNumber}</p>
-    </div>
-  `;
+  pricingPanel.innerHTML = "<p>Coach preferences do not affect pricing. BruvsChess confirms the assigned coach after payment based on availability, location, and suitability.</p>";
+  pricingPanel.classList.remove("has-prices");
 };
 
 const renderCoachProfiles = () => {
@@ -247,39 +203,18 @@ const renderCoachProfiles = () => {
   document.querySelectorAll("[data-coach-profiles]").forEach((container) => {
     const offeringKey = container.dataset.coachProfiles;
     const coachId = container.dataset.coachId;
-    const contactUrlOverride = container.dataset.contactUrl;
-    const bankTransfer = coachingConfig.bankTransfer;
     const coaches = coachingConfig.coaches.filter((coach) => (
       coach.offerings?.[offeringKey] && (!coachId || coach.id === coachId)
     ));
 
-    if (!bankTransfer || !coaches.length) return;
+    if (!coaches.length) return;
 
     container.innerHTML = "";
     container.setAttribute("aria-label", `Coaches offering ${offeringKey} lessons`);
 
     coaches.forEach((coach) => {
-      const offering = coach.offerings[offeringKey];
       const profile = document.createElement("article");
       const profileTitleId = `${coach.id}-${offeringKey}-title`;
-      const packages = offering.packages.map((item) => {
-        const perSession = item.sessions > 1 ? Math.round(item.price / item.sessions) : null;
-        const priceDetail = item.priceSuffix || (perSession
-          ? `${formatNaira(perSession)} per lesson`
-          : "Single coaching lesson");
-
-        return `
-          <article class="coach-package-card">
-            <div>
-              <span>${item.label}</span>
-              <h4>${item.name}</h4>
-            </div>
-            <strong>${formatNaira(item.price)}</strong>
-            <small>${priceDetail}</small>
-            <p>${item.description}</p>
-          </article>
-        `;
-      }).join("");
       const highlights = coach.highlights?.length
         ? `<ul class="coach-highlights">${coach.highlights.map((item) => `<li>${item}</li>`).join("")}</ul>`
         : "";
@@ -296,29 +231,9 @@ const renderCoachProfiles = () => {
             ${highlights}
           </div>
         </header>
-        <section class="coach-offering" aria-label="${offering.name} packages for ${coach.name}">
-          <div class="coach-offering-heading">
-            <span>${offering.name}</span>
-            <h4>${coach.name}'s lesson packages</h4>
-            <p>These prices apply specifically to ${coach.name}.</p>
-          </div>
-          <div class="coach-package-grid">${packages}</div>
-          <p class="transport-included">In-person package prices include your coach's travel within his regular service area. There are no extra transport charges on top of the package price.</p>
-        </section>
         <footer class="coach-profile-footer">
-          <section class="coach-bank-transfer" aria-labelledby="${coach.id}-${offeringKey}-transfer-title">
-            <span class="payment-method-label">Bank transfer</span>
-            <h4 id="${coach.id}-${offeringKey}-transfer-title">Pay after your booking is confirmed</h4>
-            <dl class="bank-details">
-              <div><dt>Account name</dt><dd>${bankTransfer.accountName}</dd></div>
-              <div><dt>Account number</dt><dd><strong>${bankTransfer.accountNumber}</strong></dd></div>
-              <div><dt>Bank</dt><dd>${bankTransfer.bankName}</dd></div>
-            </dl>
-            <button class="button secondary copy-account-number" type="button" data-account-number="${bankTransfer.accountNumber}">Copy account number</button>
-            <p class="transfer-note">Use the learner's full name as the transfer narration, then send proof of payment to <a href="mailto:info@bruvschess.org">info@bruvschess.org</a>.</p>
-            <p class="copy-status" role="status" aria-live="polite"></p>
-          </section>
-          <a class="button primary coach-contact-button" href="${contactUrlOverride || coach.contactUrl}">${coach.contactLabel}</a>
+          <p>Book through BruvsChess at our standard private lesson rates. You may indicate a preferred coach; BruvsChess confirms the assigned coach after payment based on availability, location, and suitability.</p>
+          <a class="button primary coach-contact-button" href="${coach.contactUrl}">Book Private Chess Lessons</a>
         </footer>
       `;
 
@@ -341,10 +256,6 @@ const renderCoachDirectory = () => {
     coaches.forEach((coach) => {
       const card = document.createElement("a");
       const highlights = coach.highlights?.slice(0, 3).map((item) => `<li>${item}</li>`).join("") || "";
-      const lowestPackage = coach.offerings[offeringKey].packages.reduce((lowest, item) => (
-        item.sessions > 1 && (!lowest || item.price / item.sessions < lowest.price / lowest.sessions) ? item : lowest
-      ), null);
-      const perLesson = lowestPackage ? Math.round(lowestPackage.price / lowestPackage.sessions) : null;
       const location = {
         "im-bunmi-olape": "Lagos. ",
         "adegbayi-oluwadara": "Lagos. ",
@@ -360,7 +271,7 @@ const renderCoachDirectory = () => {
           <span class="coach-directory-title">${coach.title}</span>
           <h3>${coach.name}</h3>
           <p>${coach.bio}</p>
-          <p class="coach-directory-price">${location}Service areas are confirmed during booking. In-person lessons from ${formatNaira(perLesson)} per lesson in a 10-lesson package.</p>
+          <p class="coach-directory-price">${location}Service areas and coach availability are confirmed during booking.</p>
           ${highlights ? `<ul>${highlights}</ul>` : ""}
           <strong>View coach profile <span aria-hidden="true">→</span></strong>
         </div>
@@ -486,7 +397,7 @@ const loadPaymentConfig = () => {
   }
 
   const script = document.createElement("script");
-  script.src = "payment-config.js?v=andrew-tovshima";
+  script.src = "payment-config.js?v=unified-private-pricing";
   script.onload = () => {
     loadPaymentStyles();
     renderCoachProfiles();
