@@ -30,8 +30,47 @@
       rel="stylesheet"
     >
     <link rel="stylesheet" href="styles.css?v=pricing-visibility">
+    <style>
+      .careers-page main > .section {
+        max-width: 76rem;
+        margin-inline: auto;
+        padding-block: 0;
+      }
+
+      .careers-page .subpage-hero + .section {
+        padding-top: clamp(1.5rem, 3vw, 2.25rem);
+      }
+
+      .careers-page main > .section + .section {
+        margin-top: 1rem;
+      }
+
+      .careers-page main > .section:last-child {
+        padding-bottom: clamp(1.5rem, 3vw, 2.25rem);
+      }
+
+      .careers-page .section-heading {
+        margin-bottom: 1rem;
+      }
+
+      .careers-page .card-grid {
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+      }
+
+      .careers-page .program-card {
+        min-height: 0;
+      }
+
+      .careers-page .program-card > :last-child {
+        margin-bottom: 0;
+      }
+
+      .careers-page #apply .button {
+        align-self: flex-start;
+      }
+    </style>
   </head>
-  <body>
+  <body class="careers-page">
     <header class="site-header" id="top">
       <a class="brand" href="index.html#top" aria-label="BruvsChess Educational Services home">
         <img class="brand-mark" src="assets/bruvschess-logo-cropped.jpeg" alt="">
@@ -90,7 +129,7 @@
           <h2 id="role-title">About the role</h2>
           <p>BruvsChess Educational Services is hiring a Chief Commercial Officer to lead business development, secure partnerships, and grow revenue. We are looking for someone who can find new business, build relationships with decision-makers, and turn conversations into signed contracts.</p>
         </div>
-        <div class="card-grid" style="grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));">
+        <div class="card-grid">
           <article class="program-card">
             <h3>Key responsibilities</h3>
             <ul>
