@@ -130,9 +130,9 @@ window.BRUVSCHESS_COACHING = {
       "fullName": "Samuel Abah",
       "title": "Chess Coach",
       "photo": "assets/samuel-abah.jpg",
-      "bio": "Samuel Abah is a Lagos-based chess coach who has worked with BruvsChess on school outreach and helped families arrange private lessons. His one-on-one sessions can focus on a specific goal, from learning how to start a game to preparing for a school tournament. For example, a learner studying openings can practise developing pieces, controlling the centre and deciding when to castle.",
+      "bio": "Samuel Abah is a Lagos-based chess coach with eight years of coaching experience. He has worked with BruvsChess on school outreach and helped families arrange private lessons. His one-on-one sessions can focus on a specific goal, from learning how to start a game to preparing for a school tournament. For example, a learner studying openings can practise developing pieces, controlling the centre and deciding when to castle.",
       "highlights": [
-        "School outreach with BruvsChess",
+        "8 years of chess coaching experience",
         "One-on-one coaching in Lagos",
         "Opening practice and school tournament preparation"
       ],
