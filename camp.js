@@ -50,6 +50,9 @@
   form.addEventListener('submit', e => {
     validateRole();
     if (!form.reportValidity()) { e.preventDefault(); return; }
+    if (['localhost', '127.0.0.1', '[::1]'].includes(location.hostname)) {
+      form.action = 'https://bruvschess.org/camp-registration-received';
+    }
     const button = form.querySelector('button[type="submit"]');
     button.disabled = true;
     button.textContent = 'Submitting request…';
