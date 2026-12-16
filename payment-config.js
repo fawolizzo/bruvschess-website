@@ -125,6 +125,23 @@ window.BRUVSCHESS_COACHING = {
       }
     },
     {
+      "id": "samuel-abah",
+      "name": "Samuel Abah",
+      "fullName": "Samuel Abah",
+      "title": "Chess Coach",
+      "photo": "assets/samuel-abah.jpg",
+      "bio": "Samuel Abah coaches chess with BruvsChess in Lagos. You can request him for in-person private lessons when you book.",
+      "highlights": [],
+      "profileUrl": "chess-lessons-with-samuel-abah.html",
+      "contactUrl": "private-chess-lessons.html?coach=samuel-abah#lesson-enquiry",
+      "contactLabel": "Book Private Chess Lessons",
+      "offerings": {
+        "inPerson": {
+          "name": "In-person coaching"
+        }
+      }
+    },
+    {
       "id": "engr-abdulyazid-aliyu",
       "name": "Engr. AbdulYazid Aliyu",
       "fullName": "Engr. AbdulYazid Aliyu",

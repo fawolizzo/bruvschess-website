@@ -259,6 +259,7 @@ const renderCoachDirectory = () => {
       const location = {
         "im-bunmi-olape": "Lagos. ",
         "adegbayi-oluwadara": "Lagos. ",
+        "samuel-abah": "Lagos. ",
         "engr-abdulyazid-aliyu": "Abuja. ",
         "andrew-tovshima": "Abuja. "
       }[coach.id] || "";
