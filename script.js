@@ -15,6 +15,10 @@ const enhanceProgramMenus = () => {
       <a href="private-chess-lessons.html">In-Person Private Coaching</a>
       <a href="online-chess-coaching.html">Online Chess Coaching</a>
     </div>
+    <div class="nav-subgroup">
+      <span>Camps &amp; Events</span>
+      <a href="elite-chess-training-camp.html">Elite Chess Training Camp</a>
+    </div>
   `;
 
   document.querySelectorAll(".site-nav").forEach((siteNav) => {
