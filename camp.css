@@ -8,3 +8,26 @@
 @media(min-width:721px) and (max-width:850px){.camp-page .site-header{padding-inline:.5rem;gap:.25rem}.camp-page .site-nav>a,.camp-page .nav-parent{font-size:.7rem;padding-inline:.3rem}.camp-page .site-nav .nav-call{gap:.25rem}}
 .camp-schedule{background:#fffaf0}.schedule-table{width:100%;border-collapse:collapse;max-width:1000px;text-align:left}.schedule-table th,.schedule-table td{padding:1rem 1.25rem;border-bottom:1px solid var(--line);vertical-align:top}.schedule-table thead{background:var(--purple-dark);color:white}.schedule-table tbody th{width:32%;font-weight:600;color:var(--purple)}.schedule-table tbody tr:nth-child(even){background:#f4eedf}.draft-policy{background:var(--gold-soft);border-top:2px solid var(--gold)}.draft-policy[hidden]{display:none}.policy-item{max-width:900px;border-bottom:1px solid #b88f3e55;padding:1rem 0}.policy-item p{margin-bottom:0}.policy-contact{margin-top:1.5rem;font-weight:700}@media(max-width:600px){.schedule-table th,.schedule-table td{padding:.85rem .5rem;font-size:.85rem}.schedule-table tbody th{width:40%}}
 .camp-registration{background:white}.camp-registration-form{max-width:720px;margin:2rem 0}.camp-registration-form fieldset{border:1px solid var(--line);padding:1.5rem;border-radius:16px}.camp-registration-form legend{padding:0 .5rem;font-weight:700}.camp-registration-form label{display:grid;gap:.4rem;margin:1rem 0;font-weight:600}.camp-registration-form input,.camp-registration-form select{width:100%;min-height:48px;padding:.65rem;border:1px solid var(--line);border-radius:8px;background:var(--paper)}.camp-registration-form .consent{display:flex;align-items:flex-start;gap:.7rem;font-size:.9rem}.camp-registration-form .consent input{width:22px;min-height:22px;flex:none}.camp-registration-form fieldset:disabled{opacity:.7}.camp-registration a:not(.button){text-decoration:underline}.camp-registration p{max-width:80ch}
+
+/* Keep adjacent camp sections compact while retaining the site's horizontal gutters. */
+.camp-page main > .section {
+  padding-block: clamp(1.75rem, 3vw, 3rem);
+}
+.camp-page .section-heading {
+  margin-bottom: 1.25rem;
+}
+.camp-page .section-heading > :last-child,
+.camp-page main > .section > :last-child {
+  margin-bottom: 0;
+}
+.camp-page .registration-panel {
+  margin-top: 1.25rem;
+  padding: 1.5rem;
+}
+.camp-page .camp-registration-form {
+  margin-block: 1.25rem;
+}
+@media (max-width: 600px) {
+  .camp-page main > .section { padding-block: 1.5rem; }
+  .camp-page .section-heading { margin-bottom: 1rem; }
+}
