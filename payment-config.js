@@ -145,14 +145,12 @@ window.BRUVSCHESS_COACHING = {
       "id": "engr-abdulyazid-aliyu",
       "name": "Engr. AbdulYazid Aliyu",
       "fullName": "Engr. AbdulYazid Aliyu",
-      "title": "Chess Coach · Senior Advisor, Programs and Development",
+      "title": "Chess Coach",
       "photo": "assets/abdulyazid-aliyu.jpg",
-      "bio": "Engr. AbdulYazid Aliyu is a practical chess coach who teaches learners aged five and above by demonstrating why chess ideas work rather than asking students to simply memorize moves. He also serves as Senior Advisor, Programs and Development at BruvsChess Educational Services, providing strategic guidance on program development, chess education initiatives, instructor support, partnerships, and nationwide growth.",
+      "bio": "Engr. AbdulYazid Aliyu is a practical chess coach who teaches learners aged five and above by demonstrating why chess ideas work rather than asking students to simply memorize moves.",
       "highlights": [
         "Practical, idea-based chess instruction",
-        "Coaches learners aged five and above",
-        "Senior Advisor, Programs and Development",
-        "Supports instructor development, partnerships, and nationwide growth"
+        "Coaches learners aged five and above"
       ],
       "profileUrl": "chess-lessons-with-engr-abdulyazid-aliyu.html",
       "contactUrl": "private-chess-lessons.html?coach=engr-abdulyazid-aliyu#lesson-enquiry",
