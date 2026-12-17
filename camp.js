@@ -38,10 +38,10 @@
   const roleInput = form.elements.registrant_role;
   const validateRole = () => {
     const age = Number(ageInput.value);
-    roleInput.setCustomValidity(roleInput.value === 'adult' && age !== 18
-      ? 'Only players aged 18 at the start of camp can register themselves.'
-      : roleInput.value === 'guardian' && age === 18
-        ? 'Players aged 18 should choose the self-registration option.' : '');
+    ageInput.setCustomValidity(ageInput.value && (!Number.isInteger(age) || age < 9 || age > 17)
+      ? 'Players must be aged 9–17 on February 22, 2027.' : '');
+    roleInput.setCustomValidity(roleInput.value !== 'guardian'
+      ? 'A parent or guardian must register the player.' : '');
   };
   ageInput.addEventListener('input', validateRole);
   roleInput.addEventListener('change', validateRole);
