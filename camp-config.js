@@ -6,14 +6,14 @@ window.BRUVCHESS_CAMP = Object.freeze({
   "paymentsEnabled": true,
   "notifyEnabled": false,
   "approvals": {
-    "venue": false,
-    "hotelNamingPermission": false,
+    "venue": true,
+    "hotelNamingPermission": true,
     "paymentSetup": false,
     "refundProcess": true,
     "finalPolicy": true
   },
-  "venuePreview": "Venue | Eko Hotels & Suites, Victoria Island, Lagos Room reservation pending.",
-  "venuePublic": "Venue | Eko Hotels & Suites, Victoria Island, Lagos Room reservation pending.",
+  "venuePreview": "Eko Hotels & Suites, Victoria Island, Lagos",
+  "venuePublic": "Eko Hotels & Suites, Victoria Island, Lagos",
   "showPricing": true,
   "timeZone": "Africa/Lagos",
   "prices": [
@@ -112,7 +112,7 @@ window.BRUVCHESS_CAMP = Object.freeze({
     ],
     "withdrawalContact": null
   },
-  "hotelNamingPermission": false,
+  "hotelNamingPermission": true,
   "approvedWithdrawalContact": null,
   "paymentMethod": "manual-bank-transfer"
 });
