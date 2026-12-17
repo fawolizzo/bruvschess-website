@@ -1,0 +1,9 @@
+Paid registration remains OFF; registration intake stays open.
+
+Verified existing account: Moniepoint MFB / Bruvschess Educational Services / 7081362702. No new payment platform.
+
+Missing: approved written withdrawal contact; operational refund-process approval; server-side registration and receipt endpoints; trusted FIDE eligibility verification; atomic 24-place ledger including pending holds; approved hold-expiry and late-transfer handling; authenticated bank reconciliation with audit history and idempotency. Client code is not a capacity or eligibility authority.
+
+Server contract: POST registrationEndpoint must persist the request, verify eligibility independently, calculate the fee in Lagos time and atomically hold a place, set a secure HttpOnly session cookie, and return success only after persistence. Receipt endpoint must authenticate that session, return no-store responses, and return status full/unverified without payment data when appropriate. For eligible held registrations return eligibility=verified, status=payment_pending, activeHold=true, holdExpiresAt, acceptedAt, payment (accountVerified, bankName, accountName, accountNumber, reference unique in durable storage, currency=NGN, amount), policy (approved, refundProcessApproved, withdrawalContact, items of title/text). Enforce all gates on server before returning bank data. Never accept status, eligibility, amounts, holds or payment verification from the browser. Confirmation requires an authorized operator matching an actual transfer; a screenshot is never confirmation.
+
+Do not enable paymentsEnabled until the backend is deployed and concurrency, boundary, expiry, reconciliation and browser tests pass. Existing finalPolicy approval is recorded locally; approvedWithdrawalContact is null and refundProcess approval is false. No refund contact has been invented.

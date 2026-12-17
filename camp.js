@@ -47,9 +47,22 @@
   };
   ageInput.addEventListener('input', validateRole);
   roleInput.addEventListener('change', validateRole);
-  form.addEventListener('submit', e => {
+  form.addEventListener('submit', async e => {
     validateRole();
     if (!form.reportValidity()) { e.preventDefault(); return; }
+    if (config.paymentsEnabled) {
+      e.preventDefault();
+      const endpoint = config.registrationEndpoint && new URL(config.registrationEndpoint, location.origin);
+      if (!endpoint || endpoint.origin !== location.origin) { document.querySelector('#registration-readiness').textContent = 'Paid registration is unavailable: the verified registration service is missing.'; return; }
+      const submit = form.querySelector('button[type="submit"]');
+      submit.disabled = true;
+      try {
+        const response = await fetch(endpoint, { method: 'POST', credentials: 'same-origin', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams(new FormData(form)) });
+        if (!response.ok) throw Error('Submission failed');
+        location.assign('/camp-registration-received');
+      } catch { document.querySelector('#registration-readiness').textContent = 'Registration could not be confirmed. Please retry or contact BruvChess.'; submit.disabled = false; }
+      return;
+    }
     if (['localhost', '127.0.0.1', '[::1]'].includes(location.hostname)) {
       form.action = 'https://bruvschess.org/camp-registration-received';
     }
@@ -64,6 +77,15 @@
     button.disabled = false;
     button.textContent = 'Submit registration request';
   });
+  if (config.paymentsEnabled) {
+    const walker = document.createTreeWalker(document.querySelector('main'), NodeFilter.SHOW_TEXT);
+    const nodes = []; while (walker.nextNode()) nodes.push(walker.currentNode);
+    nodes.forEach(node => { node.textContent = node.textContent
+      .replace('Live payments are currently off; registration requests remain open.', 'Paid registration is open, subject to verified eligibility and available places.')
+      .replace('Live payments are currently off. When enabled,', 'Paid registration is open. After successful registration,')
+      .replace('No place is held or confirmed by submitting this form.', 'An eligible registration can hold an available place pending payment; confirmation follows bank reconciliation.'); });
+    document.querySelector('#registration-readiness').textContent = 'Submit first. After eligibility and an available place are verified, payment instructions appear immediately on the confirmation screen. Payment pending until BruvChess matches your bank transfer.';
+  }
   const pricing = document.querySelector('[data-pricing]');
   document.querySelector('#pricing').hidden = !config.showPricing;
   const money = new Intl.NumberFormat('en-NG', { style: 'currency', currency: 'NGN', maximumFractionDigits: 0 });

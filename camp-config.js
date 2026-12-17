@@ -4,6 +4,8 @@ window.BRUVCHESS_CAMP = Object.freeze({
   "registrationStatus": "Registration requests open",
   "registrationEnabled": true,
   "paymentsEnabled": false,
+  "registrationEndpoint": null,
+  "receiptEndpoint": null,
   "notifyEnabled": false,
   "approvals": {
     "venue": false,
@@ -12,8 +14,8 @@ window.BRUVCHESS_CAMP = Object.freeze({
     "refundProcess": false,
     "finalPolicy": true
   },
-  "venuePreview": "Lagos, Nigeria. Exact venue to be announced.",
-  "venuePublic": "Lagos, Nigeria. Exact venue to be announced.",
+  "venuePreview": "Venue | Eko Hotels & Suites, Victoria Island, Lagos Room reservation pending.",
+  "venuePublic": "Venue | Eko Hotels & Suites, Victoria Island, Lagos Room reservation pending.",
   "showPricing": true,
   "timeZone": "Africa/Lagos",
   "prices": [
