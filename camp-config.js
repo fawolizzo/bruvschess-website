@@ -1,17 +1,15 @@
-// Registration requests only | payments and capacity holds remain disabled.
+// Registration intake and manual Moniepoint transfers. BruvChess reviews and matches payments manually.
 window.BRUVCHESS_CAMP = Object.freeze({
   "preview": false,
   "registrationStatus": "Registration requests open",
   "registrationEnabled": true,
-  "paymentsEnabled": false,
-  "registrationEndpoint": null,
-  "receiptEndpoint": null,
+  "paymentsEnabled": true,
   "notifyEnabled": false,
   "approvals": {
     "venue": false,
     "hotelNamingPermission": false,
     "paymentSetup": false,
-    "refundProcess": false,
+    "refundProcess": true,
     "finalPolicy": true
   },
   "venuePreview": "Venue | Eko Hotels & Suites, Victoria Island, Lagos Room reservation pending.",
@@ -115,5 +113,6 @@ window.BRUVCHESS_CAMP = Object.freeze({
     "withdrawalContact": null
   },
   "hotelNamingPermission": false,
-  "approvedWithdrawalContact": null
+  "approvedWithdrawalContact": null,
+  "paymentMethod": "manual-bank-transfer"
 });
