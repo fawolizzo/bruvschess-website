@@ -103,7 +103,7 @@ window.BRUVSCHESS_COACHING = {
       "id": "adegbayi-oluwadara",
       "name": "Adegbayi Oluwadara",
       "fullName": "Adegbayi Oluwadara",
-      "title": "Chess Instructor · FIDE-Certified Chess Education Lecturer",
+      "title": "Chess Instructor | FIDE-Certified Chess Education Lecturer",
       "photo": "assets/adegbayi-oluwadara.jpg",
       "bio": "Adegbayi Oluwadara is a FIDE-certified Chess Education Lecturer with more than 16 years of experience teaching children and adults. He coached Ondo State to a chess silver medal at the 2011 National Sports Festival, has placed at major national and West African competitions, and has taught with BruvsChess since 2016. He is the current President of the Chess Players' Association of Nigeria (CPAN).",
       "highlights": [

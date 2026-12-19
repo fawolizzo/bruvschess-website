@@ -41,3 +41,23 @@
 
 /* Anchor the portrait at the top to keep Chief Whales’ face fully visible. */
  .camp-coach > img[src="assets/chief-whales-camp.jpg"] { object-position: center top; }
+
+/* Share content rows across adjacent trainer cards, so names and biography controls align. */
+.camp-coach-grid { column-gap: 1.5rem; row-gap: 0; }
+.camp-coach { display: grid; grid-template-rows: subgrid; grid-row: span 6; row-gap: 0; margin-bottom: 1.5rem; }
+.camp-coach-copy { display: contents; }
+.camp-coach > img { height: 320px; }
+.camp-coach-copy > h3 { margin: 0; padding: 1.5rem 1.5rem .5rem; font-size: clamp(1.05rem, 2.1vw, 1.5rem); line-height: 1.4; white-space: nowrap; }
+.camp-coach-copy > .eyebrow { margin: 0; padding: 0 1.5rem .75rem; min-height: 3.6rem; line-height: 1.7; }
+.camp-coach-copy > .camp-coach-lead { margin: 0; padding: 0 1.5rem 1rem; min-height: 7.5rem; }
+.camp-coach-copy > ul { list-style: none; margin: 0; padding: 0 1.5rem 1.25rem; min-height: 10rem; }
+.camp-coach-copy > ul > li { margin: 0; padding: .2rem 0; }
+.camp-coach-copy > ul > li::before { content: "| "; color: var(--purple); font-weight: 700; }
+.camp-coach-copy > details { margin: 0 1.5rem 1.5rem; align-self: start; }
+.camp-coach summary { font-size: .9rem; }
+@media (max-width: 700px) {
+ .camp-coach-copy > h3 { padding: 1.25rem 1.25rem .5rem; font-size: clamp(1.05rem, 4.6vw, 1.5rem); }
+ .camp-coach-copy > .eyebrow, .camp-coach-copy > .camp-coach-lead, .camp-coach-copy > ul { padding-left: 1.25rem; padding-right: 1.25rem; }
+ .camp-coach-copy > details { margin-left: 1.25rem; margin-right: 1.25rem; }
+ .camp-coach > img { height: 300px; }
+}
