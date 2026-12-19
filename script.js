@@ -237,7 +237,7 @@ const renderCoachProfiles = () => {
         </header>
         <footer class="coach-profile-footer">
           <p>Book through BruvsChess at our standard private lesson rates. You may indicate a preferred coach; BruvsChess confirms the assigned coach after payment based on availability, location, and suitability.</p>
-          <a class="button primary coach-contact-button" href="${coach.contactUrl}">Book Private Chess Lessons</a>
+          <a class="button primary coach-contact-button" href="${coach.contactUrl}">${coach.contactLabel || "Book Private Chess Lessons"}</a>
         </footer>
       `;
 

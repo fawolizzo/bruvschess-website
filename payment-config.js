@@ -159,7 +159,7 @@ window.BRUVSCHESS_COACHING = {
       "summary": "A former national champion and African Games gold medallist with decades of international playing and coaching experience.",
       "profileUrl": "chess-lessons-with-im-bunmi-olape.html",
       "contactUrl": "private-chess-lessons.html?coach=im-bunmi-olape#lesson-enquiry",
-      "contactLabel": "Book Private Chess Lessons",
+      "contactLabel": "Book Private Lessons with IM Olape",
       "offerings": {
         "inPerson": {
           "name": "In-person coaching"

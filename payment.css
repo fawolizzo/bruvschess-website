@@ -668,3 +668,15 @@
 
 /* Anchor the portrait at the top to keep Chief Whales’ face fully visible. */
 .coach-directory-card > img, .coach-profile-header img[src="assets/chief-whales-camp.jpg"] { object-position: center top; }
+
+/* Private coach pages use dark text on light surfaces for readable profiles and booking. */
+.coach-detail-page .coach-profile-header { background: #fff; color: #17142e; }
+.coach-detail-page .coach-profile-header h3 { color: #17142e; }
+.coach-detail-page .coach-profile-header p { color: #373342; font-size: 1rem; line-height: 1.75; }
+.coach-detail-page .coach-title { color: #4b3a17; }
+.coach-detail-page .coach-highlights li { color: #24202f; background: #f4e4b8; border-color: #d8cba8; font-size: .82rem; }
+.coach-detail-page .contact { display: block; background: #fbf8ef; color: #17142e; }
+.coach-detail-page .contact::before { display: none; }
+.coach-detail-page .contact h2 { color: #17142e; max-width: 30ch; line-height: 1.2; }
+.coach-detail-page .contact p { color: #373342; max-width: 75ch; font-size: 1rem; line-height: 1.75; }
+.coach-detail-page .coach-hero h1, .coach-detail-page .coach-hero .lede { white-space: normal; }
