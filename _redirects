@@ -2,8 +2,6 @@
 /thank-you.html         /thank-you/                      301
 /private-chess-lessons  /private-chess-lessons.html      200
 /online-chess-coaching  /online-chess-coaching.html      200
-/im-bunmi-olape         /chess-lessons-with-im-bunmi-olape.html  200
-/chess-lessons-with-im-bunmi-olape  /chess-lessons-with-im-bunmi-olape.html  200
 /engr-yazid-aliyu       /chess-lessons-with-engr-abdulyazid-aliyu.html  301
 /chess-lessons-with-engr-yazid-aliyu  /chess-lessons-with-engr-abdulyazid-aliyu.html  301
 /chess-lessons-with-engr-yazid-aliyu.html  /chess-lessons-with-engr-abdulyazid-aliyu.html  301
@@ -13,3 +11,15 @@
 /elite-chess-training-camp.html /junior-chess-training-camp.html 301
 /elite-chess-training-camp /junior-chess-training-camp.html 301
 /junior-chess-training-camp /junior-chess-training-camp.html 200
+/chess-lessons-with-im-bunmi-olape.html /junior-chess-training-camp.html#im-bunmi-olape 301!
+/chess-lessons-with-im-bunmi-olape /junior-chess-training-camp.html#im-bunmi-olape 301!
+/im-bunmi-olape /junior-chess-training-camp.html#im-bunmi-olape 301!
+/chess-lessons-with-im-oluwafemi-balogun.html /junior-chess-training-camp.html#im-oluwafemi-balogun 301!
+/chess-lessons-with-im-oluwafemi-balogun /junior-chess-training-camp.html#im-oluwafemi-balogun 301!
+/im-oluwafemi-balogun /junior-chess-training-camp.html#im-oluwafemi-balogun 301!
+/chess-lessons-with-im-odion-aikhoje.html /junior-chess-training-camp.html#im-odion-aikhoje 301!
+/chess-lessons-with-im-odion-aikhoje /junior-chess-training-camp.html#im-odion-aikhoje 301!
+/im-odion-aikhoje /junior-chess-training-camp.html#im-odion-aikhoje 301!
+/chess-lessons-with-chief-whales.html /junior-chess-training-camp.html#chief-whales 301!
+/chess-lessons-with-chief-whales /junior-chess-training-camp.html#chief-whales 301!
+/chief-whales /junior-chess-training-camp.html#chief-whales 301!
