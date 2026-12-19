@@ -144,6 +144,29 @@ window.BRUVSCHESS_COACHING = {
       }
     },
     {
+      "id": "im-bunmi-olape",
+      "name": "IM Bunmi Olape",
+      "fullName": "International Master Bunmi Olape",
+      "title": "International Master | FIDE-Certified Instructor/Trainer",
+      "photo": "assets/im-bunmi-olape.jpg",
+      "bio": "International Master Bunmi Olape is a former Nigerian National Chess Champion and experienced coach who has represented Nigeria at major international events, including Chess Olympiads. He provides personalized, structured in-person training for beginners, school students, adult learners, and experienced players.",
+      "highlights": [
+        "Former Nigerian National Chess Champion",
+        "African Games gold medalist | 2003 and 2011",
+        "Nigeria coach at the 2006 World University Chess Championship",
+        "Coach of the Oyo State chess team",
+        "Peak FIDE rating: 2306"
+      ],
+      "profileUrl": "chess-lessons-with-im-bunmi-olape.html",
+      "contactUrl": "private-chess-lessons.html?coach=im-bunmi-olape#lesson-enquiry",
+      "contactLabel": "Book Private Lessons with IM Olape",
+      "offerings": {
+        "inPerson": {
+          "name": "In-person coaching"
+        }
+      }
+    },
+    {
       "id": "samuel-abah",
       "name": "Samuel Abah",
       "fullName": "Samuel Abah",
