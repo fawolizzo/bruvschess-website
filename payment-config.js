@@ -80,21 +80,62 @@ window.BRUVSCHESS_COACHING = {
   },
   "coaches": [
     {
-      "id": "im-oluwafemi-balogun",
-      "name": "IM Oluwafemi Balogun",
-      "fullName": "IM Oluwafemi Balogun",
-      "title": "International Master · Nigerian National Champion",
-      "photo": "assets/im-oluwafemi-balogun-camp.jpg",
-      "bio": "Oluwafemi Balogun brings world-stage experience to developing players. At the 2017 FIDE World Cup in Tbilisi, he faced then World Champion Magnus Carlsen in a two-game classical match. He became an International Master that year and won the Nigerian National Chess Championship in 2021. Through private lessons, school programmes and team coaching, he helps young players develop strategic thinking, discipline, sportsmanship and perseverance.",
+      "id": "engr-abdulyazid-aliyu",
+      "name": "Engr. AbdulYazid Aliyu",
+      "fullName": "Engr. AbdulYazid Aliyu",
+      "title": "Chess Coach",
+      "photo": "assets/abdulyazid-aliyu.jpg",
+      "bio": "Engr. AbdulYazid Aliyu is a practical chess coach who teaches learners aged five and above by demonstrating why chess ideas work rather than asking students to simply memorize moves.",
       "highlights": [
-        "Faced Magnus Carlsen in a two-game match at the 2017 FIDE World Cup",
-        "Nigerian National Chess Champion — 2021",
-        "International Master since 2017",
-        "National Sports Festival gold medallist — 2012 and 2018"
+        "Practical, idea-based chess instruction",
+        "Coaches learners aged five and above"
       ],
-      "summary": "Learn from a Nigerian champion who faced Magnus Carlsen in a two-game match at the 2017 FIDE World Cup.",
-      "profileUrl": "chess-lessons-with-im-oluwafemi-balogun.html",
-      "contactUrl": "private-chess-lessons.html?coach=im-oluwafemi-balogun#lesson-enquiry",
+      "profileUrl": "chess-lessons-with-engr-abdulyazid-aliyu.html",
+      "contactUrl": "private-chess-lessons.html?coach=engr-abdulyazid-aliyu#lesson-enquiry",
+      "contactLabel": "Book Private Chess Lessons",
+      "offerings": {
+        "inPerson": {
+          "name": "In-person coaching"
+        }
+      }
+    },
+    {
+      "id": "adegbayi-oluwadara",
+      "name": "Adegbayi Oluwadara",
+      "fullName": "Adegbayi Oluwadara",
+      "title": "Chess Instructor · FIDE-Certified Chess Education Lecturer",
+      "photo": "assets/adegbayi-oluwadara.jpg",
+      "bio": "Adegbayi Oluwadara is a FIDE-certified Chess Education Lecturer with more than 16 years of experience teaching children and adults. He coached Ondo State to a chess silver medal at the 2011 National Sports Festival, has placed at major national and West African competitions, and has taught with BruvsChess since 2016. He is the current President of the Chess Players' Association of Nigeria (CPAN).",
+      "highlights": [
+        "16+ years of chess instruction",
+        "FIDE-Certified Chess Education Lecturer",
+        "National Sports Festival silver-medal coach",
+        "Current CPAN President"
+      ],
+      "profileUrl": "chess-lessons-with-adegbayi-oluwadara.html",
+      "contactUrl": "private-chess-lessons.html?coach=adegbayi-oluwadara#lesson-enquiry",
+      "contactLabel": "Book Private Chess Lessons",
+      "offerings": {
+        "inPerson": {
+          "name": "In-person coaching"
+        }
+      }
+    },
+    {
+      "id": "andrew-tovshima",
+      "name": "Andrew Tovshima",
+      "fullName": "Andrew Tovshima (Mista Andy)",
+      "title": "Lead Chess Instructor",
+      "photo": "assets/andrew-tovshima.jpg",
+      "bio": "Andrew Tovshima, known as Mista Andy, is a Lead Chess Instructor at BruvsChess Educational Services. A committed chess player since 2005 and a coach since 2021, he teaches a practical system that helps children and adults understand positions and find strong moves independently instead of relying on memorization. He has delivered one-on-one lessons and taught in leading schools through the BruvsChess Chess in Schools program. He also plays in and hosts tournaments and serves as a chess arbiter.",
+      "highlights": [
+        "Chess player since 2005",
+        "Coaching children and adults since 2021",
+        "BruvsChess Chess in Schools instructor",
+        "Tournament host and chess arbiter"
+      ],
+      "profileUrl": "chess-lessons-with-andrew-tovshima.html",
+      "contactUrl": "private-chess-lessons.html?coach=andrew-tovshima#lesson-enquiry",
       "contactLabel": "Book Private Chess Lessons",
       "offerings": {
         "inPerson": {
@@ -126,6 +167,29 @@ window.BRUVSCHESS_COACHING = {
       }
     },
     {
+      "id": "im-oluwafemi-balogun",
+      "name": "IM Oluwafemi Balogun",
+      "fullName": "IM Oluwafemi Balogun",
+      "title": "International Master · Nigerian National Champion",
+      "photo": "assets/im-oluwafemi-balogun-camp.jpg",
+      "bio": "Oluwafemi Balogun brings world-stage experience to developing players. At the 2017 FIDE World Cup in Tbilisi, he faced then World Champion Magnus Carlsen in a two-game classical match. He became an International Master that year and won the Nigerian National Chess Championship in 2021. Through private lessons, school programmes and team coaching, he helps young players develop strategic thinking, discipline, sportsmanship and perseverance.",
+      "highlights": [
+        "Faced Magnus Carlsen in a two-game match at the 2017 FIDE World Cup",
+        "Nigerian National Chess Champion — 2021",
+        "International Master since 2017",
+        "National Sports Festival gold medallist — 2012 and 2018"
+      ],
+      "summary": "Learn from a Nigerian champion who faced Magnus Carlsen in a two-game match at the 2017 FIDE World Cup.",
+      "profileUrl": "chess-lessons-with-im-oluwafemi-balogun.html",
+      "contactUrl": "private-chess-lessons.html?coach=im-oluwafemi-balogun#lesson-enquiry",
+      "contactLabel": "Book Private Chess Lessons",
+      "offerings": {
+        "inPerson": {
+          "name": "In-person coaching"
+        }
+      }
+    },
+    {
       "id": "chief-whales",
       "name": "Oyeleye Olawale Peter (Chief Whales)",
       "fullName": "Oyeleye Olawale Peter (Chief Whales)",
@@ -149,28 +213,6 @@ window.BRUVSCHESS_COACHING = {
       }
     },
     {
-      "id": "adegbayi-oluwadara",
-      "name": "Adegbayi Oluwadara",
-      "fullName": "Adegbayi Oluwadara",
-      "title": "Chess Instructor · FIDE-Certified Chess Education Lecturer",
-      "photo": "assets/adegbayi-oluwadara.jpg",
-      "bio": "Adegbayi Oluwadara is a FIDE-certified Chess Education Lecturer with more than 16 years of experience teaching children and adults. He coached Ondo State to a chess silver medal at the 2011 National Sports Festival, has placed at major national and West African competitions, and has taught with BruvsChess since 2016. He is the current President of the Chess Players' Association of Nigeria (CPAN).",
-      "highlights": [
-        "16+ years of chess instruction",
-        "FIDE-Certified Chess Education Lecturer",
-        "National Sports Festival silver-medal coach",
-        "Current CPAN President"
-      ],
-      "profileUrl": "chess-lessons-with-adegbayi-oluwadara.html",
-      "contactUrl": "private-chess-lessons.html?coach=adegbayi-oluwadara#lesson-enquiry",
-      "contactLabel": "Book Private Chess Lessons",
-      "offerings": {
-        "inPerson": {
-          "name": "In-person coaching"
-        }
-      }
-    },
-    {
       "id": "samuel-abah",
       "name": "Samuel Abah",
       "fullName": "Samuel Abah",
@@ -184,48 +226,6 @@ window.BRUVSCHESS_COACHING = {
       ],
       "profileUrl": "chess-lessons-with-samuel-abah.html",
       "contactUrl": "private-chess-lessons.html?coach=samuel-abah#lesson-enquiry",
-      "contactLabel": "Book Private Chess Lessons",
-      "offerings": {
-        "inPerson": {
-          "name": "In-person coaching"
-        }
-      }
-    },
-    {
-      "id": "engr-abdulyazid-aliyu",
-      "name": "Engr. AbdulYazid Aliyu",
-      "fullName": "Engr. AbdulYazid Aliyu",
-      "title": "Chess Coach",
-      "photo": "assets/abdulyazid-aliyu.jpg",
-      "bio": "Engr. AbdulYazid Aliyu is a practical chess coach who teaches learners aged five and above by demonstrating why chess ideas work rather than asking students to simply memorize moves.",
-      "highlights": [
-        "Practical, idea-based chess instruction",
-        "Coaches learners aged five and above"
-      ],
-      "profileUrl": "chess-lessons-with-engr-abdulyazid-aliyu.html",
-      "contactUrl": "private-chess-lessons.html?coach=engr-abdulyazid-aliyu#lesson-enquiry",
-      "contactLabel": "Book Private Chess Lessons",
-      "offerings": {
-        "inPerson": {
-          "name": "In-person coaching"
-        }
-      }
-    },
-    {
-      "id": "andrew-tovshima",
-      "name": "Andrew Tovshima",
-      "fullName": "Andrew Tovshima (Mista Andy)",
-      "title": "Lead Chess Instructor",
-      "photo": "assets/andrew-tovshima.jpg",
-      "bio": "Andrew Tovshima, known as Mista Andy, is a Lead Chess Instructor at BruvsChess Educational Services. A committed chess player since 2005 and a coach since 2021, he teaches a practical system that helps children and adults understand positions and find strong moves independently instead of relying on memorization. He has delivered one-on-one lessons and taught in leading schools through the BruvsChess Chess in Schools program. He also plays in and hosts tournaments and serves as a chess arbiter.",
-      "highlights": [
-        "Chess player since 2005",
-        "Coaching children and adults since 2021",
-        "BruvsChess Chess in Schools instructor",
-        "Tournament host and chess arbiter"
-      ],
-      "profileUrl": "chess-lessons-with-andrew-tovshima.html",
-      "contactUrl": "private-chess-lessons.html?coach=andrew-tovshima#lesson-enquiry",
       "contactLabel": "Book Private Chess Lessons",
       "offerings": {
         "inPerson": {

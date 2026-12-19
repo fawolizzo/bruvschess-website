@@ -665,3 +665,6 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* Anchor the portrait at the top to keep Chief Whales’ face fully visible. */
+.coach-directory-card > img, .coach-profile-header img[src="assets/chief-whales-camp.jpg"] { object-position: center top; }
