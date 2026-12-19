@@ -61,3 +61,6 @@
  .camp-coach-copy > details { margin-left: 1.25rem; margin-right: 1.25rem; }
  .camp-coach > img { height: 300px; }
 }
+
+/* Preserve the space above Balogun’s head when the landscape photo fills a card. */
+.camp-coach > img[src="assets/im-oluwafemi-balogun-camp.jpg"] { object-position: center top; }
