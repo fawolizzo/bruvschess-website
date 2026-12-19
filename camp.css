@@ -73,3 +73,22 @@
 .camp-hero > .hero-copy { max-width: none; }
 @media (min-width: 1000px) { .camp-hero .camp-hero-heading h1 { white-space: nowrap; } }
 @media (max-width: 800px) { .camp-hero { row-gap: 1.5rem; } .camp-hero .camp-hero-heading h1 { font-size: clamp(1.8rem, 5.6vw, 2.8rem); } }
+
+/* Let section introductions and supporting copy use the same full width as their grids. */
+.camp-page .section-heading,
+.camp-page .section-heading > p,
+.camp-page .training .section-heading > p:not(.eyebrow),
+.camp-page main > .section > p,
+.camp-page .camp-registration p,
+.camp-page .camp-bank-transfer p,
+.camp-page .camp-faq details,
+.camp-page .camp-faq details p,
+.camp-page .policy-item,
+.camp-page .schedule-table {
+  max-width: none;
+}
+.camp-page .section-heading > p,
+.camp-page main > .section > p {
+  white-space: normal;
+  text-wrap: wrap;
+}
