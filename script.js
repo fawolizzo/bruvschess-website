@@ -177,7 +177,7 @@ const populateCoachSelects = () => {
       .forEach((coach) => {
         const option = document.createElement("option");
         option.value = coach.name;
-        option.textContent = `${coach.name} — ${coach.title}`;
+        option.textContent = `${coach.name} | ${coach.title}`;
         option.dataset.coachOption = coach.id;
         select.append(option);
 
