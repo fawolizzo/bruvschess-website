@@ -80,21 +80,67 @@ window.BRUVSCHESS_COACHING = {
   },
   "coaches": [
     {
+      "id": "im-oluwafemi-balogun",
+      "name": "IM Oluwafemi Balogun",
+      "fullName": "IM Oluwafemi Balogun",
+      "title": "International Master · Nigerian National Champion",
+      "photo": "assets/im-oluwafemi-balogun-camp.jpg",
+      "bio": "Oluwafemi Balogun brings world-stage experience to developing players. At the 2017 FIDE World Cup in Tbilisi, he faced then World Champion Magnus Carlsen in a two-game classical match. He became an International Master that year and won the Nigerian National Chess Championship in 2021. Through private lessons, school programmes and team coaching, he helps young players develop strategic thinking, discipline, sportsmanship and perseverance.",
+      "highlights": [
+        "Faced Magnus Carlsen in a two-game match at the 2017 FIDE World Cup",
+        "Nigerian National Chess Champion — 2021",
+        "International Master since 2017",
+        "National Sports Festival gold medallist — 2012 and 2018"
+      ],
+      "summary": "Learn from a Nigerian champion who faced Magnus Carlsen in a two-game match at the 2017 FIDE World Cup.",
+      "profileUrl": "chess-lessons-with-im-oluwafemi-balogun.html",
+      "contactUrl": "private-chess-lessons.html?coach=im-oluwafemi-balogun#lesson-enquiry",
+      "contactLabel": "Book Private Chess Lessons",
+      "offerings": {
+        "inPerson": {
+          "name": "In-person coaching"
+        }
+      }
+    },
+    {
       "id": "im-bunmi-olape",
       "name": "IM Bunmi Olape",
-      "fullName": "International Master Bunmi Olape",
-      "title": "International Master · FIDE-Certified Instructor/Trainer",
-      "photo": "assets/im-bunmi-olape.jpg",
-      "bio": "International Master Bunmi Olape is a former Nigerian National Chess Champion and experienced coach who has represented Nigeria at major international events, including Chess Olympiads. He provides personalized, structured in-person training for beginners, school students, adult learners, and experienced players.",
+      "fullName": "IM Bunmi Olape",
+      "title": "International Master · FIDE-Certified Instructor and Trainer",
+      "photo": "assets/im-bunmi-olape-camp.jpg",
+      "bio": "Olubunmi Olape, widely known as Bunmi Olape, is a former Nigerian National Chess Champion with a peak FIDE rating of 2306. He has represented Nigeria at numerous Chess Olympiads, winning individual gold medals at the African Games in Abuja in 2003 and Maputo in 2011. His coaching career includes leading Nigeria’s team at the 2006 World University Chess Championship, coaching Oyo State, and serving as captain/trainer of Nigeria’s national team at the 2026 Chess Olympiad in Samarkand. His experience across playing, coaching and chess administration gives learners a broad understanding of competitive chess.",
       "highlights": [
         "Former Nigerian National Chess Champion",
-        "African Games gold medalist — 2003 and 2011",
-        "Nigeria coach at the 2006 World University Chess Championship",
-        "Former coach of the Oyo State chess team",
-        "Peak FIDE rating: 2306"
+        "African Games individual gold — 2003 and 2011",
+        "Nigeria captain/trainer — 2026 Chess Olympiad",
+        "Peak FIDE rating: 2306 · FIDE ID: 8500290"
       ],
+      "summary": "A former national champion and African Games gold medallist with decades of international playing and coaching experience.",
       "profileUrl": "chess-lessons-with-im-bunmi-olape.html",
       "contactUrl": "private-chess-lessons.html?coach=im-bunmi-olape#lesson-enquiry",
+      "contactLabel": "Book Private Chess Lessons",
+      "offerings": {
+        "inPerson": {
+          "name": "In-person coaching"
+        }
+      }
+    },
+    {
+      "id": "chief-whales",
+      "name": "Oyeleye Olawale Peter (Chief Whales)",
+      "fullName": "Oyeleye Olawale Peter (Chief Whales)",
+      "title": "National Arbiter · FIDE-Licensed Chess in Schools Instructor",
+      "photo": "assets/chief-whales-camp.jpg",
+      "bio": "Oyeleye Olawale Peter, known in the chess community as Chief Whales, has more than two decades of experience in chess education and player development. He teaches children from as young as four and has coached players who progressed to FIDE ratings of 2000. His teaching experience includes Chrisland Schools, Home Science Schools, Tender Cradle School, Woodland High School, Phidel College and Dainty Oaks School, alongside serving as Lead Instructor at Pedachess Academy. He is the author of Every Beginner’s Chess Textbook and a six-level workbook series. His structured approach helps learners develop concentration, patience, creativity, discipline and problem-solving skills.",
+      "highlights": [
+        "More than 20 years in chess education",
+        "Coached players who reached FIDE ratings of 2000",
+        "Author of Every Beginner’s Chess Textbook and six-level workbooks",
+        "National Arbiter and former Lead Instructor at Pedachess Academy"
+      ],
+      "summary": "An experienced educator and author who combines structured chess learning with patient guidance for young players.",
+      "profileUrl": "chess-lessons-with-chief-whales.html",
+      "contactUrl": "private-chess-lessons.html?coach=chief-whales#lesson-enquiry",
       "contactLabel": "Book Private Chess Lessons",
       "offerings": {
         "inPerson": {

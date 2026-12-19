@@ -275,7 +275,7 @@ const renderCoachDirectory = () => {
         <div class="coach-directory-card-copy">
           <span class="coach-directory-title">${coach.title}</span>
           <h3>${coach.name}</h3>
-          <p>${coach.bio}</p>
+          <p>${coach.summary || coach.bio}</p>
           <p class="coach-directory-price">${location}Service areas and coach availability are confirmed during booking.</p>
           ${highlights ? `<ul>${highlights}</ul>` : ""}
           <strong>View coach profile <span aria-hidden="true">→</span></strong>
