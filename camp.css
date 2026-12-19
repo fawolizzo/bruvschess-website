@@ -64,3 +64,12 @@
 
 /* Preserve the space above Balogun’s head when the landscape photo fills a card. */
 .camp-coach > img[src="assets/im-oluwafemi-balogun-camp.jpg"] { object-position: center top; }
+
+/* Give the programme name full-width prominence above the introduction and facts. */
+.camp-hero { row-gap: 1.75rem; align-items: start; }
+.camp-hero-heading { grid-column: 1 / -1; min-width: 0; }
+.camp-hero .camp-hero-heading h1 { max-width: none; margin: .6rem 0 .9rem; font-size: clamp(1.8rem, 3.1vw, 3.5rem); font-weight: 800; line-height: 1.18; letter-spacing: -.035em; text-wrap: balance; }
+.camp-tagline { margin: 0; color: #4e485b; font-size: clamp(1rem, 1.5vw, 1.25rem); font-weight: 600; }
+.camp-hero > .hero-copy { max-width: none; }
+@media (min-width: 1000px) { .camp-hero .camp-hero-heading h1 { white-space: nowrap; } }
+@media (max-width: 800px) { .camp-hero { row-gap: 1.5rem; } .camp-hero .camp-hero-heading h1 { font-size: clamp(1.8rem, 5.6vw, 2.8rem); } }
