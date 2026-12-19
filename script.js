@@ -17,7 +17,7 @@ const enhanceProgramMenus = () => {
     </div>
     <div class="nav-subgroup">
       <span>Camps &amp; Events</span>
-      <a href="elite-chess-training-camp.html">Elite Chess Training Camp</a>
+      <a href="junior-chess-training-camp.html">Junior Chess Training Camp</a>
     </div>
   `;
 
