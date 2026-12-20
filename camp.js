@@ -1,3 +1,5 @@
+import { RATING_MINIMUMS, validateRating } from './camp-eligibility.mjs';
+
 (() => {
   const toggle = document.querySelector('.nav-toggle');
   const nav = document.querySelector('.site-nav');
@@ -36,6 +38,31 @@
   const form = document.querySelector('.camp-registration-form');
   const ageInput = form.elements.player_age_at_camp;
   const roleInput = form.elements.registrant_role;
+  const ratingType = form.elements.rating_type;
+  const rating = form.elements.rating;
+  const fideId = form.elements.fide_id;
+  const localSystem = form.elements.local_rating_system;
+  const updateRatingFields = () => {
+    const isFide = ratingType.value === 'fide';
+    const isLocal = ratingType.value === 'local';
+    document.querySelector('#fide-rating-fields').hidden = !isFide;
+    document.querySelector('#local-rating-fields').hidden = !isLocal;
+    fideId.disabled = !isFide;
+    fideId.required = isFide;
+    localSystem.disabled = !isLocal;
+    localSystem.required = isLocal;
+    rating.min = String(RATING_MINIMUMS[ratingType.value] || 1000);
+    document.querySelector('#rating-label').textContent = isFide ? 'Player FIDE standard rating' : isLocal ? 'Player local chess rating' : 'Player rating';
+    [ratingType, rating, fideId, localSystem].forEach(input => input.setCustomValidity(''));
+  };
+  const validateRatingFields = () => {
+    [ratingType, rating, fideId, localSystem].forEach(input => input.setCustomValidity(''));
+    const errors = validateRating(Object.fromEntries(new FormData(form)));
+    Object.entries(errors).forEach(([name, message]) => form.elements[name].setCustomValidity(message));
+  };
+  ratingType.addEventListener('change', updateRatingFields);
+  [rating, fideId, localSystem].forEach(input => input.addEventListener('input', () => input.setCustomValidity('')));
+  updateRatingFields();
   const validateRole = () => {
     const age = Number(ageInput.value);
     ageInput.setCustomValidity(ageInput.value && (!Number.isInteger(age) || age < 9 || age > 17)
@@ -47,6 +74,7 @@
   roleInput.addEventListener('change', validateRole);
   form.addEventListener('submit', async e => {
     validateRole();
+    validateRatingFields();
     if (!form.reportValidity()) { e.preventDefault(); return; }
     if (['localhost', '127.0.0.1', '[::1]'].includes(location.hostname)) {
       form.action = 'https://bruvschess.org/camp-registration-received';
@@ -54,10 +82,11 @@
     const button = form.querySelector('button[type="submit"]');
     button.disabled = true;
     button.textContent = 'Submitting request…';
-    // Native URL-encoded POST reaches Netlify Forms from both localhost and the live page.
+    // Native POST passes server eligibility validation before the existing Netlify Forms intake.
     // Only the server's success navigation acknowledges receipt; no local success is simulated.
   });
   window.addEventListener('pageshow', () => {
+    updateRatingFields();
     const button = form.querySelector('button[type="submit"]');
     button.disabled = false;
     button.textContent = 'Submit registration request';
