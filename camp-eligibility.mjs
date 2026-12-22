@@ -4,9 +4,10 @@ export const RATING_MINIMUMS = Object.freeze({ fide: 1400, local: 1000 });
 export function validateRating(values) {
   const errors = {};
   const type = String(values.rating_type ?? '').trim();
+  if (type === 'unrated') return errors;
   const text = String(values.rating ?? '').trim();
   if (!Object.hasOwn(RATING_MINIMUMS, type)) {
-    errors.rating_type = 'Choose either FIDE standard or local chess rating.';
+    errors.rating_type = 'Choose FIDE standard, local chess rating, or Unrated.';
     return errors;
   }
   if (!/^\d+$/.test(text) || !Number.isSafeInteger(Number(text)) || Number(text) < RATING_MINIMUMS[type]) {

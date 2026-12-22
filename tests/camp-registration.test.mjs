@@ -6,6 +6,8 @@ import register from '../netlify/edge-functions/camp-registration.js';
 
 const base = { 'form-name': 'elite-camp-2027', registrant_role: 'guardian', registrant_name: 'Test Guardian', email: 'camp-test@example.com', player_age_at_camp: '12', player_country: 'Ghana', policy_acknowledged: 'on', 'bot-field': '' };
 const cases = [
+  ['unrated without rating or FIDE ID', { rating_type: 'unrated' }, true],
+  ['unknown rating type', { rating_type: 'other' }, false],
   ['FIDE 1400', { rating_type: 'fide', rating: '1400', fide_id: '1234567' }, true],
   ['FIDE 1399', { rating_type: 'fide', rating: '1399', fide_id: '1234567' }, false],
   ['local 1000', { rating_type: 'local', rating: '1000', local_rating_system: 'Test Local Chess Federation' }, true],
@@ -69,7 +71,8 @@ test('copy, detected form fields and payment configuration stay consistent', () 
   assert.doesNotMatch(html, /FIDE standard 1000\+|standard rating (?:of |of at least )1000|rated 1000\+ are eligible/);
   for (const name of ['rating_type', 'rating', 'fide_id', 'local_rating_system']) assert.ok(html.includes(`name="${name}"`));
   assert.match(html, /action="\/camp-registration-received" data-netlify="true"/);
-  assert.match(html, /Players qualify with either a FIDE standard rating of 1400 or higher OR a local chess rating of 1000 or higher\. Only one is required\./);
+  assert.match(html, /Players qualify with either a FIDE standard rating of 1400 or higher OR a local chess rating of 1000 or higher\. Only one rating is required for rated players\. Unrated players are also welcome; no rating or FIDE ID is required\./);
+  assert.match(html, /<option value="unrated">Unrated<\/option>/);
   assert.ok(html.includes('7081362702'));
-  assert.match(html, /camp\.js\?v=rating-options/);
+  assert.match(html, /camp\.js\?v=fizz-pixel-design/);
 });

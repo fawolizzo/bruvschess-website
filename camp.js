@@ -10,7 +10,7 @@ import { RATING_MINIMUMS, validateRating } from './camp-eligibility.mjs';
   });
   nav.addEventListener('click', e => { if (e.target.closest('a')) close(); });
   document.addEventListener('keydown', e => { if (e.key === 'Escape') { close(); toggle.focus(); } });
-  matchMedia('(min-width: 721px)').addEventListener('change', close);
+  matchMedia('(min-width: 981px)').addEventListener('change', close);
   const config = window.BRUVCHESS_CAMP;
   if (!config) return; // Static HTML remains readable with registration disabled.
   document.querySelectorAll('[data-registration-status]').forEach(el => { el.textContent = config.registrationStatus; el.disabled = true; });
@@ -45,6 +45,13 @@ import { RATING_MINIMUMS, validateRating } from './camp-eligibility.mjs';
   const updateRatingFields = () => {
     const isFide = ratingType.value === 'fide';
     const isLocal = ratingType.value === 'local';
+    const isUnrated = !isFide && !isLocal;
+    if (isUnrated) rating.value = '';
+    if (!isFide) fideId.value = '';
+    if (!isLocal) localSystem.value = '';
+    document.querySelector('#player-rating-field').hidden = isUnrated;
+    rating.disabled = isUnrated;
+    rating.required = !isUnrated;
     document.querySelector('#fide-rating-fields').hidden = !isFide;
     document.querySelector('#local-rating-fields').hidden = !isLocal;
     fideId.disabled = !isFide;
@@ -60,7 +67,8 @@ import { RATING_MINIMUMS, validateRating } from './camp-eligibility.mjs';
     const errors = validateRating(Object.fromEntries(new FormData(form)));
     Object.entries(errors).forEach(([name, message]) => form.elements[name].setCustomValidity(message));
   };
-  ratingType.addEventListener('change', updateRatingFields);
+  ratingType.addEventListener('change', () => { rating.value = ''; updateRatingFields(); });
+  form.addEventListener('reset', () => queueMicrotask(updateRatingFields));
   [rating, fideId, localSystem].forEach(input => input.addEventListener('input', () => input.setCustomValidity('')));
   updateRatingFields();
   const validateRole = () => {
