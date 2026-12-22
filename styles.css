@@ -2167,3 +2167,12 @@ h3 {
     font-size: 0.7rem;
   }
 }
+
+/* Keep the footer wordmark readable against its dark background. */
+.site-footer .brand.footer-brand {
+  color: #ffffff;
+  background: transparent;
+  border-color: transparent;
+}
+.site-footer .brand.footer-brand strong { color: #ffffff; }
+.site-footer .brand.footer-brand small { color: #e6e0f5; }
